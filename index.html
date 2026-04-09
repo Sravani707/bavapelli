@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Santhosh ❤️ Srilekha Wedding</title>
+
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+  margin:0;
+  font-family:'Playfair Display',serif;
+  background:#140814;
+  color:white;
+  overflow-x:hidden;
+}
+
+/* ---------- COVER SCREEN ---------- */
+
+#cover{
+  height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+
+  background:
+  linear-gradient(rgba(20,8,20,0.6),rgba(20,8,20,0.8)),
+  url("cover.jpeg");
+
+  background-size:cover;
+  background-position:center;
+}
+
+#cover h1{
+  font-size:28px;
+  letter-spacing:3px;
+}
+
+#cover h2{
+  font-size:52px;
+  color:gold;
+  margin:10px 0;
+}
+
+.openBtn{
+  margin-top:30px;
+  padding:15px 35px;
+  font-size:18px;
+  border:none;
+  border-radius:30px;
+  background:gold;
+  color:black;
+  cursor:pointer;
+  transition:0.4s;
+}
+
+.openBtn:hover{
+  transform:scale(1.1);
+}
+
+/* ---------- INVITATION ---------- */
+
+#invitation{
+  display:none;
+}
+
+/* glass card */
+.section{
+  margin:80px auto;
+  width:85%;
+  max-width:800px;
+  padding:40px;
+  border-radius:20px;
+  background:rgba(255,255,255,0.05);
+  backdrop-filter:blur(12px);
+  box-shadow:0 0 30px rgba(255,215,0,0.2);
+  text-align:center;
+}
+
+.section h2{
+  color:gold;
+  font-size:36px;
+}
+
+.names{
+  font-size:48px;
+  color:gold;
+}
+
+a{
+  color:gold;
+  text-decoration:none;
+  font-size:18px;
+}
+
+/* footer */
+.footer{
+  text-align:center;
+  padding:40px;
+  opacity:0.7;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- MUSIC -->
+<audio id="music" loop>
+  <source src="music.mp3" type="audio/mp3">
+</audio>
+
+<!-- COVER PAGE -->
+<div id="cover">
+  <h1>Wedding Invitation</h1>
+  <h2>Santhosh ❤️ Srilekha</h2>
+  <p>Two Hearts • One Journey</p>
+
+  <button class="openBtn" onclick="openInvite()">
+    Open Invitation
+  </button>
+</div>
+
+<!-- MAIN INVITATION -->
+<div id="invitation">
+
+  <div class="section" data-aos="fade-up">
+    <h2>Together With Their Families</h2>
+    <p class="names">Santhosh ❤️ Srilekha</p>
+    <p>Request the pleasure of your presence</p>
+  </div>
+
+  <div class="section" data-aos="fade-right">
+    <h2>Wedding Ceremony</h2>
+    <p>📅 26 February 2026</p>
+    <p>⏰ 11:00 AM</p>
+    <p>📍 Wedding Hall Name</p>
+  </div>
+
+  <div class="section" data-aos="fade-left">
+    <h2>Venue Location</h2>
+    <a href="https://maps.google.com" target="_blank">
+      View on Google Maps
+    </a>
+  </div>
+
+  <div class="footer">
+    Made with ❤️ for Santhosh & Srilekha
+  </div>
+
+</div>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+<script>
+function openInvite(){
+  document.getElementById("cover").style.display="none";
+  document.getElementById("invitation").style.display="block";
+
+  AOS.init({duration:1500});
+
+  document.getElementById("music").play();
+}
+</script>
+
+</body>
+</html>
